@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lionel Messi Fanpage</title>
+    <style>
+      :root {
+        --bg: #0b132b;
+        --card: #1c2541;
+        --accent: #5bc0be;
+        --text: #e0fbfc;
+        --muted: #98c1d9;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+        background: radial-gradient(circle at top, #1c2541, var(--bg));
+        color: var(--text);
+      }
+      header {
+        text-align: center;
+        padding: 64px 20px 40px;
+      }
+      h1 {
+        margin: 0;
+        font-size: clamp(2rem, 5vw, 3.5rem);
+        letter-spacing: 1px;
+      }
+      .subtitle {
+        color: var(--muted);
+        margin-top: 12px;
+        font-size: 1.1rem;
+      }
+      .container {
+        width: min(1100px, 92%);
+        margin: 0 auto 60px;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        gap: 20px;
+      }
+      .card {
+        background: rgba(28, 37, 65, 0.9);
+        border: 1px solid rgba(91, 192, 190, 0.35);
+        border-radius: 16px;
+        padding: 20px;
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+      }
+      .card h2 {
+        margin-top: 0;
+        color: var(--accent);
+      }
+      .hero {
+        grid-column: 1 / -1;
+        display: grid;
+        grid-template-columns: 1.1fr 1fr;
+        gap: 20px;
+        align-items: center;
+      }
+      .hero img {
+        width: 100%;
+        border-radius: 14px;
+        border: 1px solid rgba(255, 255, 255, 0.2);
+      }
+      ul {
+        padding-left: 20px;
+        margin: 0;
+        line-height: 1.8;
+      }
+      .quote {
+        font-size: 1.15rem;
+        color: #d8f3dc;
+        border-left: 4px solid var(--accent);
+        padding-left: 14px;
+        margin: 0;
+      }
+      footer {
+        text-align: center;
+        color: var(--muted);
+        padding: 24px;
+        font-size: 0.92rem;
+      }
+      @media (max-width: 768px) {
+        .hero { grid-template-columns: 1fr; }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>⚽ Lionel Messi Fanpage</h1>
+      <p class="subtitle">献给足球史上最伟大的 10 号之一</p>
+    </header>
+
+    <main class="container">
+      <section class="card hero">
+        <div>
+          <h2>传奇简介</h2>
+          <p>
+            Lionel Andrés Messi（莱昂内尔·安德烈斯·梅西）是阿根廷职业足球运动员，
+            以超强盘带、精准射门和创造力闻名于世。无论是在俱乐部还是国家队，
+            他都书写了无数经典时刻。
+          </p>
+          <p class="quote">“你必须为梦想而战，哪怕过程再艰难。”</p>
+        </div>
+        <img
+          src="https://upload.wikimedia.org/wikipedia/commons/8/89/Portrait_Lionel_Messi.jpg"
+          alt="Lionel Messi portrait"
+        />
+      </section>
+
+      <section class="card">
+        <h2>主要荣誉</h2>
+        <ul>
+          <li>多次获得金球奖（Ballon d'Or）</li>
+          <li>FIFA 世界杯冠军（2022）</li>
+          <li>美洲杯冠军（2021）</li>
+          <li>欧洲冠军联赛冠军（多次）</li>
+          <li>联赛冠军与杯赛冠军无数</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>技术特点</h2>
+        <ul>
+          <li>低重心高速盘带</li>
+          <li>左脚终结能力顶级</li>
+          <li>任意球与远射威胁大</li>
+          <li>传球视野开阔，组织能力强</li>
+          <li>关键比赛心理素质稳定</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>为什么我们喜欢 Messi？</h2>
+        <ul>
+          <li>用天赋与努力重新定义“伟大”</li>
+          <li>始终保持谦逊与专注</li>
+          <li>关键时刻屡次挺身而出</li>
+          <li>激励无数年轻球迷追求梦想</li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>Made with ❤️ by Messi fans | Vamos Argentina 🇦🇷</footer>
+  </body>
+</html>
